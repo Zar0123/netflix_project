@@ -234,5 +234,5 @@ GROUP BY 1;
 
 
 
-## Author
-Zar Chi Lin Htet - [GitHub / www.linkedin.com/in/zar-chi-lin-htet-863b18286]
+## Author - Zar Chi Lin Htet
+- **LinkedIn**: [Connect with me professionally](https://www.linkedin.com/in/zar-chi-lin-htet-863b18286)
